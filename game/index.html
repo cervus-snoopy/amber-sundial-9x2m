@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sundial Garden — a sunlit hedge-maze race</title>
+<meta name="description" content="Race the sundial through five topiary hedge mazes. Ink your cartographer's map as you explore, gather sun-seeds, fetch the brass key, dodge hedge-keepers and reach the golden gate.">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(180deg, #bfe8ff 0%, #eaf7e2 45%, #a8d98a 100%);
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  main { width: min(1280px, 100vw); }
+  canvas {
+    display: block; width: 100%; height: auto; aspect-ratio: 1280 / 480;
+    border-radius: 10px; box-shadow: 0 18px 50px rgba(30, 70, 25, 0.35);
+    background: #eaf7e2;
+  }
+  @media (max-width: 700px) { canvas { border-radius: 0; } }
+</style>
+</head>
+<body>
+<main>
+  <canvas id="garden" width="1280" height="480"
+    aria-label="Sundial Garden maze game. Use WASD or arrow keys to walk, or click a corridor to pathfind there. Press H for a compass hint, P to pause, R to restart, M to mute."></canvas>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
